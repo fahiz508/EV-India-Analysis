@@ -1,2 +1,2 @@
 # EV-India-Analysis
-Excel-based data cleaning and Power BI dashboard analyzing India’s EV market. Includes derived metrics, segment insights, and interactive visuals to explore brand-wise and model-wise EV trends.
+A data analysis project exploring India’s Electric Vehicle landscape using Excel and Power BI. Includes cleaned and structured EV data with derived metrics such as Price-per-KM, Performance Index, and Efficiency Score. The interactive Power BI dashboard highlights EV trends across brands, segments, price ranges, and battery capacities.
